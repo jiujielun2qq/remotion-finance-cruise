@@ -1,0 +1,21 @@
+{
+  "name": "remotion-cruise",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.tsx",
+    "check": "tsc --noEmit",
+    "render": "remotion render src/index.tsx Cruise out/Cruise.mp4 --concurrency=4 --crf=15 --image-format=png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.546",
+    "remotion": "4.0.546",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.3",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}
